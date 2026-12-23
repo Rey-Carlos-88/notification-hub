@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python local environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Local databases and logs
+*.db
+*.sqlite3
+*.log
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Local backup files
+docker-compose.backup.yml

@@ -1,0 +1,13 @@
+﻿fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+pyodbc
+alembic
+python-dotenv
+pytest
+pytest-asyncio
+httpx2
+ruff
+confluent-kafka==2.16.2
